@@ -12,16 +12,16 @@
 | Old (Nov 2025) | New (this doc) | Why |
 |---|---|---|
 | Primary audience: anyone making "strategic decisions" | Primary ICP: fractional operators and independent advisors; secondary: product builders | STRATEGY.md "Who it's for" |
-| Funnel leads with the free assessment (`/assessment`) | Funnel leads with the guest session (`/try`, free, no signup) | The session is the product; the assessment sells a diagnostic the strategy no longer centers |
-| "$25/session", monetization presented as imminent | Pricing removed; monetization is future-framed only | Payment is gated behind beta criteria; `CREDIT_SYSTEM_ENABLED` defaults false (U1: WTP NOT-INSTRUMENTED) |
+| Funnel leads with the free assessment (`/assessment`) | Direct visitors to the public Method Kit [Quickstart](https://github.com/hollandkevint/thinkhaven-method-kit#quickstart) | The hosted trial is retired; the kit is now the public path for running the method |
+| "$25/session", monetization presented as imminent | No live hosted pricing; the public method kit is free | The retired app has no current payment path; do not imply signup or pricing |
 | Single persona ("strategic thinking tools", Mary as sole voice) | Board of six advisors with distinct worldviews | Matches the former landing hero and `board-members.ts` |
 | "300+ hours building" credibility claim | Dropped | Unverifiable, and effort is not the pitch |
 | Goal: "50+ assessment completions, 20+ signups" | Goals tied to STRATEGY.md metrics: completed pressure tests, artifact share-outs, method-kit activation | STRATEGY.md key metrics |
 | No method-kit story | Open method kit as a distribution track | STRATEGY.md "Open method distribution" |
-| Claims about product behavior asserted from memory | Current-behavior claims trace to U2 CONFIRMED rows; everything weaker is future-framed or method/vision language | Plan R4; drift audit found the "session won't close without an artifact" promise is NOT enforced (U2 claim 7, MISSING), so no post makes it |
+| Claims about product behavior asserted from memory | Historical app-behavior claims trace to U2 CONFIRMED rows; everything weaker is historical, future-framed, or method/vision language | Plan R4; drift audit found the "session won't close without an artifact" promise is NOT enforced (U2 claim 7, MISSING), so no post makes it |
 
 **Claim traceability key (U2 drift audit):** This table goes stale the moment the audited code changes. Before adding a new shipped-behavior claim, re-verify it against a fresh drift audit, not this snapshot.
-- CONFIRMED, safe to state as shipped behavior: earned-recommendation gate (no kill/commit verdict before exchange 5), skepticism escalation on overconfidence (devil's-advocate mode shift), shareable decision-record link (public share path with token, caps, RLS).
+- CONFIRMED, safe to state as historical app behavior: earned-recommendation gate (no kill/commit verdict before exchange 5), skepticism escalation on overconfidence (devil's-advocate mode shift), shareable decision-record link (public share path with token, caps, RLS).
 - Exists but WEAK (mechanism present, coverage weak): board registry + speaker switching, anti-sycophancy prompt posture, challenge-loop phases. Posts describe these as what a session *was* (consistent with the former landing page), never as guaranteed enforcement.
 - MISSING: artifact-gated session close. No post promises "won't let you finish without an artifact."
 
@@ -120,7 +120,7 @@ Fork it, break it, tell me where the method is wrong. That argument is worth mor
 | Lenny's community (existing) | Adapted P3 (earned recommendation) for the PM/product-leader audience (secondary ICP) | Anti-sycophancy angle lands best with PMs burned by agreeable AI. |
 | No custom Slack/Discord communities | n/a | Standing decision (2026-04-07). |
 
-Monetization language across all channels: future-framed only ("free during beta"). Nothing is sold as live. Per U1, WTP instrumentation does not exist yet; the beta's job is engagement and artifact share-out signal first.
+Monetization language across all channels: do not describe a live hosted offer. The public Method Kit is free; this draft makes no current pricing or signup claim. The retired app's WTP instrumentation is historical context only.
 
 ---
 
