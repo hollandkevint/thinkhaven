@@ -395,7 +395,7 @@ The visual design source of truth is `docs/design/design-system.pen`. It contain
 
 ### Font Loading
 
-Fonts are loaded through `next/font/google` in `apps/web/app/layout.tsx`, not a raw `<link>` tag. The exported variables are `--font-display`, `--font-body`, and `--font-mono`.
+Fonts are loaded from versioned Fontsource packages in `apps/web/app/layout.tsx`, not a raw `<link>` tag or a build-time Google Fonts request. The exported variables are `--font-display`, `--font-body`, and `--font-mono`.
 
 ### Dark Mode
 

@@ -23,6 +23,9 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.80.0",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/jost": "5.3.1",
+    "@fontsource/libre-baskerville": "5.3.1",
     "@hookform/resolvers": "^5.2.1",
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",

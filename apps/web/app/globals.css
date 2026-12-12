@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Fonts loaded via next/font in layout.tsx:
+/* Fonts loaded from versioned Fontsource packages in layout.tsx:
    - Jost (--font-display): Futura-style sans-serif for headings
    - Libre Baskerville (--font-body): Readable serif for body text
    - JetBrains Mono (--font-mono): Monospace for code */
