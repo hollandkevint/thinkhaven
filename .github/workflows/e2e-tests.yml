@@ -16,7 +16,9 @@ env:
 jobs:
   e2e-tests:
     name: E2E Tests
-    runs-on: ubuntu-latest
+    # Playwright 1.55.1 does not support the Ubuntu image now selected by
+    # ubuntu-latest (26.04); keep the runner on its supported 24.04 image.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     steps:
