@@ -1,32 +1,18 @@
 import type { Metadata } from "next";
-import { Jost, Libre_Baskerville, JetBrains_Mono } from "next/font/google";
+import "@fontsource/jost/latin-400.css";
+import "@fontsource/jost/latin-500.css";
+import "@fontsource/jost/latin-600.css";
+import "@fontsource/jost/latin-700.css";
+import "@fontsource/libre-baskerville/latin-400.css";
+import "@fontsource/libre-baskerville/latin-400-italic.css";
+import "@fontsource/libre-baskerville/latin-700.css";
+import "@fontsource/libre-baskerville/latin-700-italic.css";
+import "@fontsource/jetbrains-mono/latin-400.css";
+import "@fontsource/jetbrains-mono/latin-500.css";
 import "./globals.css";
 import { AuthProvider } from '../lib/auth/AuthContext';
 import { PostHogProvider } from './providers';
 import Navigation from './components/ui/navigation';
-
-// Wes Anderson-inspired typography
-const jost = Jost({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const libreBaskerville = Libre_Baskerville({
-  variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  style: ["normal", "italic"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "ThinkHaven",
@@ -41,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="light" suppressHydrationWarning>
       <body
-        className={`${jost.variable} ${libreBaskerville.variable} ${jetbrainsMono.variable} font-body antialiased bg-cream text-ink`}
+        className="font-body antialiased bg-cream text-ink"
       >
         <PostHogProvider>
           <AuthProvider>
