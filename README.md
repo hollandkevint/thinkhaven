@@ -1,14 +1,14 @@
 # ThinkHaven
 
-Decision architecture platform for people who need to pressure-test strategic choices before they build, pitch, publish, or defend them.
+Source for the retired ThinkHaven decision-making app, a decision architecture platform for people who need to pressure-test strategic choices before they build, pitch, publish, or defend them.
 
-ThinkHaven turns a messy idea into a defensible artifact: what to build, kill, pivot, defer, or defend, and why. The hosted product provides adaptive sessions, memory, artifact generation, and a board of advisors with distinct worldviews.
+The app turned a messy idea into a defensible artifact: what to build, kill, pivot, defer, or defend, and why. Before retirement, it provided adaptive sessions, memory, artifact generation, and a board of advisors with distinct worldviews. This repository is preserved for historical and technical reference.
 
-**Live application:** https://thinkhaven.co
+**Status:** The hosted app was retired in November 2026. To use the method today, start with the [Method Kit quickstart](https://github.com/hollandkevint/thinkhaven-method-kit#quickstart) or run the concrete [`b2b-idea-vetting`](https://github.com/hollandkevint/thinkhaven-method-kit/blob/main/skills/b2b-idea-vetting/SKILL.md) pressure test.
 
 ## Open Method
 
-ThinkHaven's public method layer lives in the open-source [ThinkHaven Method Kit](https://github.com/hollandkevint/thinkhaven-method-kit). Use the kit to run prompts and playbooks manually; use the hosted product when you want guided sessions, memory, artifacts, and board-style pressure-testing.
+ThinkHaven's public method layer lives in the open-source [ThinkHaven Method Kit](https://github.com/hollandkevint/thinkhaven-method-kit). Follow the kit's [Quickstart](https://github.com/hollandkevint/thinkhaven-method-kit#quickstart) or run its concrete [`b2b-idea-vetting`](https://github.com/hollandkevint/thinkhaven-method-kit/blob/main/skills/b2b-idea-vetting/SKILL.md) method. The hosted application is retired; this repository is not a live service.
 
 ## Local Development
 
@@ -26,7 +26,7 @@ Visit http://localhost:3000.
 - **Artifact first:** chat is the input; the work product is a shareable decision artifact.
 - **Anti-sycophancy:** the system challenges assumptions instead of validating them.
 - **Board of advisors:** Mary facilitates while Victoria, Casey, Elaine, Omar, and Taylor apply distinct decision lenses.
-- **Hosted execution layer:** the app turns open decision methods into adaptive, persistent sessions.
+- **Former hosted execution layer:** the retired app turned open decision methods into adaptive, persistent sessions.
 
 ## Repository Structure
 
@@ -54,4 +54,4 @@ See `AGENTS.md` for project-specific commands, constraints, and known test statu
 
 Kevin Holland
 
-kevin@thinkhaven.co
+kevin@kevintholland.com
